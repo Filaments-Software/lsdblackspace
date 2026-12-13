@@ -1,0 +1,204 @@
+{
+  "RootObject": {
+    "__guid": "eeef497f-aacb-4f68-b08a-ac2142f2b05f",
+    "__version": 2,
+    "Flags": 0,
+    "Name": "chair (9)",
+    "Position": "0,0,0",
+    "Rotation": "0,0,0.258819,0.9659258",
+    "Scale": "1,1,1",
+    "Tags": "buildable",
+    "Enabled": true,
+    "NetworkMode": 1,
+    "NetworkFlags": 0,
+    "NetworkOrphaned": 1,
+    "NetworkTransmit": true,
+    "OwnerTransfer": 1,
+    "Components": [
+      {
+        "__type": "Bloodsigil.Buildable",
+        "__guid": "0157f317-5f75-4796-874b-6c323d12679d",
+        "__enabled": true,
+        "Flags": 0,
+        "Collider": {
+          "_type": "component",
+          "component_id": "b9d632e9-599b-45b1-9bbd-432d3a96884a",
+          "go": "eeef497f-aacb-4f68-b08a-ac2142f2b05f",
+          "component_type": "ModelCollider"
+        },
+        "HealthOverride": 900,
+        "MaxHealth": 0,
+        "MaxRepairability": 0,
+        "Model": "models/map-models/lsdblackspace/chair.vmdl",
+        "NavMeshArea": {
+          "_type": "component",
+          "component_id": "8273d224-9bc0-48d9-9ca4-1540ca4c315f",
+          "go": "eeef497f-aacb-4f68-b08a-ac2142f2b05f",
+          "component_type": "NavMeshArea"
+        },
+        "OnComponentDestroy": null,
+        "OnComponentDisabled": null,
+        "OnComponentEnabled": null,
+        "OnComponentFixedUpdate": null,
+        "OnComponentStart": null,
+        "OnComponentUpdate": null,
+        "Renderer": {
+          "_type": "component",
+          "component_id": "162cc777-72ad-4c26-b0e2-a4737827dffa",
+          "go": "eeef497f-aacb-4f68-b08a-ac2142f2b05f",
+          "component_type": "ModelRenderer"
+        },
+        "Rigidbody": {
+          "_type": "component",
+          "component_id": "8e03f61a-2b81-4c04-b1d1-e4efc144f958",
+          "go": "eeef497f-aacb-4f68-b08a-ac2142f2b05f",
+          "component_type": "Rigidbody"
+        }
+      },
+      {
+        "__type": "Sandbox.ModelRenderer",
+        "__guid": "162cc777-72ad-4c26-b0e2-a4737827dffa",
+        "__enabled": true,
+        "Flags": 0,
+        "BodyGroups": 18446744073709551615,
+        "CreateAttachments": false,
+        "LodOverride": null,
+        "MaterialGroup": null,
+        "MaterialOverride": "materials/dev_nyro/dev_gray-19.vmat",
+        "Materials": null,
+        "Model": "models/map-models/lsdblackspace/chair.vmdl",
+        "OnComponentDestroy": null,
+        "OnComponentDisabled": null,
+        "OnComponentEnabled": null,
+        "OnComponentFixedUpdate": null,
+        "OnComponentStart": null,
+        "OnComponentUpdate": null,
+        "RenderOptions": {
+          "GameLayer": true,
+          "OverlayLayer": false,
+          "BloomLayer": false,
+          "AfterUILayer": false
+        },
+        "RenderType": "On",
+        "Tint": "1,1,1,1"
+      },
+      {
+        "__type": "Sandbox.ModelCollider",
+        "__guid": "b9d632e9-599b-45b1-9bbd-432d3a96884a",
+        "__enabled": true,
+        "Flags": 0,
+        "ColliderFlags": 0,
+        "Elasticity": null,
+        "Friction": null,
+        "IsTrigger": false,
+        "Model": "models/map-models/lsdblackspace/chair.vmdl",
+        "OnComponentDestroy": null,
+        "OnComponentDisabled": null,
+        "OnComponentEnabled": null,
+        "OnComponentFixedUpdate": null,
+        "OnComponentStart": null,
+        "OnComponentUpdate": null,
+        "OnObjectTriggerEnter": null,
+        "OnObjectTriggerExit": null,
+        "OnTriggerEnter": null,
+        "OnTriggerExit": null,
+        "RollingResistance": null,
+        "Static": false,
+        "Surface": null,
+        "SurfaceVelocity": "0,0,0"
+      },
+      {
+        "__type": "Sandbox.Rigidbody",
+        "__guid": "8e03f61a-2b81-4c04-b1d1-e4efc144f958",
+        "__enabled": true,
+        "Flags": 0,
+        "AngularDamping": 0,
+        "EnableImpactDamage": true,
+        "EnhancedCcd": false,
+        "Gravity": true,
+        "GravityScale": 1,
+        "ImpactDamage": 0,
+        "LinearDamping": 0,
+        "Locking": {
+          "X": false,
+          "Y": false,
+          "Z": false,
+          "Pitch": false,
+          "Yaw": false,
+          "Roll": false
+        },
+        "MassCenterOverride": "0,0,0",
+        "MassOverride": 0,
+        "MinImpactDamageSpeed": 500,
+        "MotionEnabled": true,
+        "OnComponentDestroy": null,
+        "OnComponentDisabled": null,
+        "OnComponentEnabled": null,
+        "OnComponentFixedUpdate": null,
+        "OnComponentStart": null,
+        "OnComponentUpdate": null,
+        "OverrideMassCenter": false,
+        "RigidbodyFlags": 0,
+        "StartAsleep": false
+      },
+      {
+        "__type": "Sandbox.NavMeshArea",
+        "__guid": "8273d224-9bc0-48d9-9ca4-1540ca4c315f",
+        "__enabled": true,
+        "Flags": 0,
+        "Area": null,
+        "IsBlocker": false,
+        "LinkedCollider": null,
+        "OnComponentDestroy": null,
+        "OnComponentDisabled": null,
+        "OnComponentEnabled": null,
+        "OnComponentFixedUpdate": null,
+        "OnComponentStart": null,
+        "OnComponentUpdate": null,
+        "SceneVolume": {
+          "Type": "Box",
+          "Sphere": {
+            "Center": "0,0,0",
+            "Radius": 10
+          },
+          "Box": {
+            "Mins": "-16,-16,-16",
+            "Maxs": "16,15.99126,16"
+          },
+          "Capsule": {
+            "CenterA": "0,0,10",
+            "CenterB": "0,0,90",
+            "Radius": 10
+          }
+        }
+      }
+    ],
+    "Children": [],
+    "__properties": {
+      "NetworkInterpolation": true,
+      "TimeScale": 1,
+      "WantsSystemScene": true,
+      "Metadata": {},
+      "NavMesh": {
+        "Enabled": false,
+        "IncludeStaticBodies": true,
+        "IncludeKeyframedBodies": true,
+        "EditorAutoUpdate": false,
+        "AgentHeight": 64,
+        "AgentRadius": 16,
+        "AgentStepSize": 18,
+        "AgentMaxSlope": 40,
+        "ExcludedBodies": "",
+        "IncludedBodies": ""
+      }
+    },
+    "__variables": []
+  },
+  "ResourceVersion": 2,
+  "ShowInMenu": false,
+  "MenuPath": null,
+  "MenuIcon": null,
+  "DontBreakAsTemplate": false,
+  "__references": [],
+  "__version": 2
+}

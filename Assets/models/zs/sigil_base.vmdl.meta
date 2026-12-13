@@ -1,0 +1,29 @@
+{
+  "guid": "6e70b708-c51b-474a-b7da-20d99eeb5182",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Sigil Base",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "sigilbase",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "SingleAssetSource": "models/zs/sigil_base.vmdl",
+        "ParentPackage": "fss.lsdblackspace"
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

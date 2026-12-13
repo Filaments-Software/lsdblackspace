@@ -1,0 +1,185 @@
+{
+  "RootObject": {
+    "__guid": "c770dd29-3c06-4e0b-b67a-2f655b972b03",
+    "__version": 2,
+    "Flags": 0,
+    "Name": "plank",
+    "Position": "0,0,0",
+    "Rotation": "0,0,0,1",
+    "Scale": "1,1,1",
+    "Tags": "buildable",
+    "Enabled": true,
+    "NetworkMode": 1,
+    "NetworkFlags": 0,
+    "NetworkOrphaned": 1,
+    "NetworkTransmit": true,
+    "OwnerTransfer": 1,
+    "Components": [
+      {
+        "__type": "Bloodsigil.Buildable",
+        "__guid": "02c2908d-ee91-4092-bc10-4f6ef3169887",
+        "__enabled": true,
+        "Flags": 0,
+        "Collider": {
+          "_type": "component",
+          "component_id": "8b3f6dc9-7d3a-4b61-97c6-1d6894bf4c6a",
+          "go": "c770dd29-3c06-4e0b-b67a-2f655b972b03",
+          "component_type": "ModelCollider"
+        },
+        "HealthOverride": 250,
+        "MaxHealth": 0,
+        "MaxRepairability": 0,
+        "Model": "prefabs/buildables/lsdblackspace/plank.vmdl",
+        "NavMeshArea": {
+          "_type": "component",
+          "component_id": "f154e1f7-6da0-4c5f-9c69-4f9d42a789e4",
+          "go": "c770dd29-3c06-4e0b-b67a-2f655b972b03",
+          "component_type": "NavMeshArea"
+        },
+        "OnComponentDestroy": null,
+        "OnComponentDisabled": null,
+        "OnComponentEnabled": null,
+        "OnComponentFixedUpdate": null,
+        "OnComponentStart": null,
+        "OnComponentUpdate": null,
+        "Renderer": {
+          "_type": "component",
+          "component_id": "f705c786-88f7-4f2f-86f5-09994779c98b",
+          "go": "c770dd29-3c06-4e0b-b67a-2f655b972b03",
+          "component_type": "ModelRenderer"
+        },
+        "Rigidbody": {
+          "_type": "component",
+          "component_id": "e174674c-0c57-4d2c-a514-c2537eb6696f",
+          "go": "c770dd29-3c06-4e0b-b67a-2f655b972b03",
+          "component_type": "Rigidbody"
+        }
+      },
+      {
+        "__type": "Sandbox.ModelRenderer",
+        "__guid": "f705c786-88f7-4f2f-86f5-09994779c98b",
+        "__enabled": true,
+        "Flags": 0,
+        "BodyGroups": 18446744073709551615,
+        "CreateAttachments": false,
+        "LodOverride": null,
+        "MaterialGroup": null,
+        "MaterialOverride": null,
+        "Materials": null,
+        "Model": "prefabs/buildables/lsdblackspace/plank.vmdl",
+        "OnComponentDestroy": null,
+        "OnComponentDisabled": null,
+        "OnComponentEnabled": null,
+        "OnComponentFixedUpdate": null,
+        "OnComponentStart": null,
+        "OnComponentUpdate": null,
+        "RenderOptions": {
+          "GameLayer": true,
+          "OverlayLayer": false,
+          "BloomLayer": false,
+          "AfterUILayer": false
+        },
+        "RenderType": "On",
+        "Tint": "1,1,1,1"
+      },
+      {
+        "__type": "Sandbox.ModelCollider",
+        "__guid": "8b3f6dc9-7d3a-4b61-97c6-1d6894bf4c6a",
+        "__enabled": true,
+        "Flags": 0,
+        "ColliderFlags": 0,
+        "Elasticity": null,
+        "Friction": null,
+        "IsTrigger": false,
+        "Model": "prefabs/buildables/lsdblackspace/plank.vmdl",
+        "OnComponentDestroy": null,
+        "OnComponentDisabled": null,
+        "OnComponentEnabled": null,
+        "OnComponentFixedUpdate": null,
+        "OnComponentStart": null,
+        "OnComponentUpdate": null,
+        "OnObjectTriggerEnter": null,
+        "OnObjectTriggerExit": null,
+        "OnTriggerEnter": null,
+        "OnTriggerExit": null,
+        "RollingResistance": null,
+        "Static": false,
+        "Surface": null,
+        "SurfaceVelocity": "0,0,0"
+      },
+      {
+        "__type": "Sandbox.Rigidbody",
+        "__guid": "e174674c-0c57-4d2c-a514-c2537eb6696f",
+        "__enabled": true,
+        "Flags": 0,
+        "AngularDamping": 0,
+        "EnableImpactDamage": true,
+        "EnhancedCcd": false,
+        "Gravity": true,
+        "GravityScale": 1,
+        "ImpactDamage": 0,
+        "LinearDamping": 0,
+        "Locking": {
+          "X": false,
+          "Y": false,
+          "Z": false,
+          "Pitch": false,
+          "Yaw": false,
+          "Roll": false
+        },
+        "MassCenterOverride": "0,0,0",
+        "MassOverride": 0,
+        "MinImpactDamageSpeed": 500,
+        "MotionEnabled": true,
+        "OnComponentDestroy": null,
+        "OnComponentDisabled": null,
+        "OnComponentEnabled": null,
+        "OnComponentFixedUpdate": null,
+        "OnComponentStart": null,
+        "OnComponentUpdate": null,
+        "OverrideMassCenter": false,
+        "RigidbodyFlags": 0,
+        "StartAsleep": false
+      },
+      {
+        "__type": "Sandbox.NavMeshArea",
+        "__guid": "f154e1f7-6da0-4c5f-9c69-4f9d42a789e4",
+        "__enabled": true,
+        "Flags": 0,
+        "Area": null,
+        "IsBlocker": false,
+        "LinkedCollider": null,
+        "OnComponentDestroy": null,
+        "OnComponentDisabled": null,
+        "OnComponentEnabled": null,
+        "OnComponentFixedUpdate": null,
+        "OnComponentStart": null,
+        "OnComponentUpdate": null,
+        "SceneVolume": {
+          "Type": "Box",
+          "Sphere": {
+            "Center": "0,0,0",
+            "Radius": 10
+          },
+          "Box": {
+            "Mins": "-4,-64,-4",
+            "Maxs": "4,64,4"
+          },
+          "Capsule": {
+            "CenterA": "0,0,10",
+            "CenterB": "0,0,90",
+            "Radius": 10
+          }
+        }
+      }
+    ],
+    "Children": []
+  },
+  "ResourceVersion": 2,
+  "ShowInMenu": false,
+  "MenuPath": null,
+  "MenuIcon": null,
+  "DontBreakAsTemplate": false,
+  "__references": [],
+  "__version": 2
+}

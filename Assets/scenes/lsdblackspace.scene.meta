@@ -1,0 +1,28 @@
+{
+  "guid": "c535ff8f-e558-44a8-b270-ec72e63b190f",
+  "publish": {
+    "Enabled": true,
+    "ProjectConfig": {
+      "Title": "LSD Black Space",
+      "Type": "map",
+      "Org": "fss",
+      "Ident": "lsdblackspace",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PackageReferences": [
+        "fss.bloodsigil"
+      ],
+      "EditorReferences": null,
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "Metadata": {
+        "SingleAssetSource": "scenes/lsd black space.scene",
+        "ParentPackage": "fss.bloodsigil",
+        "GameSupport": [
+          "fss.bloodsigil"
+        ]
+      }
+    }
+  }
+}

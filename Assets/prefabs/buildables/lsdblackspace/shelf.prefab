@@ -1,0 +1,185 @@
+{
+  "RootObject": {
+    "__guid": "fb5e0e7a-a3a0-486e-921c-a621d03ff24e",
+    "__version": 2,
+    "Flags": 0,
+    "Name": "shelf",
+    "Position": "0,0,0",
+    "Rotation": "0,0,0,1",
+    "Scale": "1,0.9,1",
+    "Tags": "buildable",
+    "Enabled": true,
+    "NetworkMode": 1,
+    "NetworkFlags": 0,
+    "NetworkOrphaned": 1,
+    "NetworkTransmit": true,
+    "OwnerTransfer": 1,
+    "Components": [
+      {
+        "__type": "Sandbox.ModelRenderer",
+        "__guid": "dcfcac87-d79c-40c6-856d-c34c7209e43d",
+        "__enabled": true,
+        "Flags": 0,
+        "BodyGroups": 18446744073709551615,
+        "CreateAttachments": false,
+        "LodOverride": null,
+        "MaterialGroup": null,
+        "MaterialOverride": null,
+        "Materials": null,
+        "Model": "models/map-models/lsdblackspace/shelf.vmdl",
+        "OnComponentDestroy": null,
+        "OnComponentDisabled": null,
+        "OnComponentEnabled": null,
+        "OnComponentFixedUpdate": null,
+        "OnComponentStart": null,
+        "OnComponentUpdate": null,
+        "RenderOptions": {
+          "GameLayer": true,
+          "OverlayLayer": false,
+          "BloomLayer": false,
+          "AfterUILayer": false
+        },
+        "RenderType": "On",
+        "Tint": "1,1,1,1"
+      },
+      {
+        "__type": "Sandbox.ModelCollider",
+        "__guid": "4890020f-75f7-4603-99ec-ec5c20cce52d",
+        "__enabled": true,
+        "Flags": 0,
+        "ColliderFlags": 0,
+        "Elasticity": null,
+        "Friction": null,
+        "IsTrigger": false,
+        "Model": "models/map-models/lsdblackspace/shelf.vmdl",
+        "OnComponentDestroy": null,
+        "OnComponentDisabled": null,
+        "OnComponentEnabled": null,
+        "OnComponentFixedUpdate": null,
+        "OnComponentStart": null,
+        "OnComponentUpdate": null,
+        "OnObjectTriggerEnter": null,
+        "OnObjectTriggerExit": null,
+        "OnTriggerEnter": null,
+        "OnTriggerExit": null,
+        "RollingResistance": null,
+        "Static": false,
+        "Surface": null,
+        "SurfaceVelocity": "0,0,0"
+      },
+      {
+        "__type": "Sandbox.Rigidbody",
+        "__guid": "7da5b383-14be-496a-b7bb-cfe89c8f77b5",
+        "__enabled": true,
+        "Flags": 0,
+        "AngularDamping": 0,
+        "EnableImpactDamage": true,
+        "EnhancedCcd": false,
+        "Gravity": true,
+        "GravityScale": 1,
+        "ImpactDamage": 0,
+        "LinearDamping": 0,
+        "Locking": {
+          "X": false,
+          "Y": false,
+          "Z": false,
+          "Pitch": false,
+          "Yaw": false,
+          "Roll": false
+        },
+        "MassCenterOverride": "0,0,0",
+        "MassOverride": 2000,
+        "MinImpactDamageSpeed": 500,
+        "MotionEnabled": true,
+        "OnComponentDestroy": null,
+        "OnComponentDisabled": null,
+        "OnComponentEnabled": null,
+        "OnComponentFixedUpdate": null,
+        "OnComponentStart": null,
+        "OnComponentUpdate": null,
+        "OverrideMassCenter": false,
+        "RigidbodyFlags": 0,
+        "StartAsleep": false
+      },
+      {
+        "__type": "Bloodsigil.Buildable",
+        "__guid": "6b686ef4-0066-4810-b476-d7c7dd859cc5",
+        "__enabled": true,
+        "Flags": 0,
+        "Collider": {
+          "_type": "component",
+          "component_id": "4890020f-75f7-4603-99ec-ec5c20cce52d",
+          "go": "fb5e0e7a-a3a0-486e-921c-a621d03ff24e",
+          "component_type": "ModelCollider"
+        },
+        "HealthOverride": 2000,
+        "MaxHealth": 0,
+        "MaxRepairability": 0,
+        "Model": "models/map-models/lsdblackspace/shelf.vmdl",
+        "NavMeshArea": {
+          "_type": "component",
+          "component_id": "87928f0f-c88c-4e99-a124-49ec1b32bfd7",
+          "go": "fb5e0e7a-a3a0-486e-921c-a621d03ff24e",
+          "component_type": "NavMeshArea"
+        },
+        "OnComponentDestroy": null,
+        "OnComponentDisabled": null,
+        "OnComponentEnabled": null,
+        "OnComponentFixedUpdate": null,
+        "OnComponentStart": null,
+        "OnComponentUpdate": null,
+        "Renderer": {
+          "_type": "component",
+          "component_id": "dcfcac87-d79c-40c6-856d-c34c7209e43d",
+          "go": "fb5e0e7a-a3a0-486e-921c-a621d03ff24e",
+          "component_type": "ModelRenderer"
+        },
+        "Rigidbody": {
+          "_type": "component",
+          "component_id": "7da5b383-14be-496a-b7bb-cfe89c8f77b5",
+          "go": "fb5e0e7a-a3a0-486e-921c-a621d03ff24e",
+          "component_type": "Rigidbody"
+        }
+      },
+      {
+        "__type": "Sandbox.NavMeshArea",
+        "__guid": "87928f0f-c88c-4e99-a124-49ec1b32bfd7",
+        "__enabled": true,
+        "Flags": 0,
+        "Area": null,
+        "IsBlocker": false,
+        "LinkedCollider": null,
+        "OnComponentDestroy": null,
+        "OnComponentDisabled": null,
+        "OnComponentEnabled": null,
+        "OnComponentFixedUpdate": null,
+        "OnComponentStart": null,
+        "OnComponentUpdate": null,
+        "SceneVolume": {
+          "Type": "Box",
+          "Sphere": {
+            "Center": "0,0,0",
+            "Radius": 10
+          },
+          "Box": {
+            "Mins": "-18,-50,0",
+            "Maxs": "18,50,85"
+          },
+          "Capsule": {
+            "CenterA": "0,0,10",
+            "CenterB": "0,0,90",
+            "Radius": 10
+          }
+        }
+      }
+    ],
+    "Children": []
+  },
+  "ResourceVersion": 2,
+  "ShowInMenu": false,
+  "MenuPath": null,
+  "MenuIcon": null,
+  "DontBreakAsTemplate": false,
+  "__references": [],
+  "__version": 2
+}

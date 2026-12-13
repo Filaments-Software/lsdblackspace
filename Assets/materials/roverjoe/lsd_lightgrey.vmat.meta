@@ -1,0 +1,29 @@
+{
+  "guid": "00000000-0000-0000-70ee-d47100000000",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Lsd Lightgrey",
+      "Type": "material",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "lsdlightgrey",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "SingleAssetSource": "materials/roverjoe/lsd_lightgrey.vmat",
+        "ParentPackage": "fss.lsdblackspace"
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "guid": "2b2e80db-6c79-4f90-bead-bc3a37f9a580",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Lsd Darkgrey",
+      "Type": "material",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "lsddarkgrey",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "SingleAssetSource": "materials/roverjoe/lsd_darkgrey.vmat",
+        "ParentPackage": "fss.lsdblackspace"
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

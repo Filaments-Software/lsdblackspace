@@ -1,0 +1,108 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode = 
+	{
+		_class = "RootNode"
+		children = 
+		[
+			{
+				_class = "RenderMeshList"
+				children = 
+				[
+					{
+						_class = "RenderMeshFile"
+						filename = "models\\map-models\\lsdblackspace\\dmx\\mesh\\grate.dmx"
+						import_translation = [ 6.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "BoundsCenter"
+						align_origin_z_type = "BoundsMin"
+						parent_bone = ""
+						import_filter = 
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children = 
+				[
+					{
+						_class = "PhysicsShapeBox"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						origin = [ 0.089258, 0.0, 4.960544 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						dimensions = [ 76.248131, 10.0, 10.098398 ]
+					},
+					{
+						_class = "PhysicsShapeBox"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						origin = [ 0.089258, 0.0, 76.058914 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						dimensions = [ 76.248131, 10.0, 8.153772 ]
+					},
+					{
+						_class = "PhysicsShapeBox"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						origin = [ 33.978489, -0.020413, 41.166523 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						dimensions = [ 8.056036, 8.082903, 62.44265 ]
+					},
+					{
+						_class = "PhysicsShapeBox"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						origin = [ 12.012893, -0.020413, 41.1665 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						dimensions = [ 12.070559, 8.082903, 62.44265 ]
+					},
+					{
+						_class = "PhysicsShapeBox"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						origin = [ -11.9871, -0.020413, 41.1665 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						dimensions = [ 12.070559, 8.082903, 62.44265 ]
+					},
+					{
+						_class = "PhysicsShapeBox"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						origin = [ -34.0215, -0.020413, 41.1665 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						dimensions = [ 8.056036, 8.082903, 62.44265 ]
+					},
+				]
+			},
+			{
+				_class = "MaterialGroupList"
+				children = 
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps = [  ]
+						use_global_default = false
+						global_default_material = ""
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

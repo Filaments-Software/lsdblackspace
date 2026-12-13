@@ -1,0 +1,29 @@
+{
+  "guid": "00000208-0000-0000-90ed-677a00000000",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Sigil Crystal",
+      "Type": "material",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "sigilcrystal",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "SingleAssetSource": "materials/zs/sigil/sigil_crystal.vmat",
+        "ParentPackage": "fss.lsdblackspace"
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

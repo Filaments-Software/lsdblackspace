@@ -1,0 +1,23 @@
+{
+  "guid": "00000000-0000-0000-70ee-377a00000000",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Zs Lsd Black Space",
+      "Type": "map",
+      "Org": "local",
+      "Ident": "zslsdblackspace",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PackageReferences": [],
+      "EditorReferences": [],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "Metadata": {
+        "SingleAssetSource": "maps/zs_lsd_black_space.vmap",
+        "ParentPackage": "fss.bloodsigil"
+      }
+    }
+  }
+}

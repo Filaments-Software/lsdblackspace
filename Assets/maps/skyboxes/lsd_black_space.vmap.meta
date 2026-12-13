@@ -1,0 +1,25 @@
+{
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Lsd Black Space",
+      "Type": "map",
+      "Org": "local",
+      "Ident": "lsdblackspace",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PackageReferences": [],
+      "EditorReferences": [
+        "sillypusa.goldenfreddy#33229"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "Metadata": {
+        "SingleAssetSource": "maps/skyboxes/lsd_black_space.vmap",
+        "ParentPackage": "fss.bloodsigil"
+      }
+    }
+  },
+  "guid": "efe0fa10-edf8-47c1-80ff-4b7115ecbf7a"
+}

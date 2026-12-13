@@ -1,0 +1,29 @@
+{
+  "guid": "a6d543f0-4914-4421-aa27-83c871c7e896",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Dev Gray 09",
+      "Type": "material",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "devgray09",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "SingleAssetSource": "materials/dev_nyro/dev_gray-09.vmat",
+        "ParentPackage": "fss.lsdblackspace"
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

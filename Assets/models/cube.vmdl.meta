@@ -1,0 +1,29 @@
+{
+  "guid": "4c9e44c3-f1cb-4ab3-99ba-ba27ab84c539",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Cube",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "cube",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "SingleAssetSource": "models/cube.vmdl",
+        "ParentPackage": "fss.lsdblackspace"
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

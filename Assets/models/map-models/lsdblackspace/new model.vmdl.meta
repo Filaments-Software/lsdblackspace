@@ -1,0 +1,23 @@
+{
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "New Model",
+      "Type": "model",
+      "Org": "local",
+      "Ident": "newmodel",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "fss.bloodsigil#153736"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "Metadata": {
+        "SingleAssetSource": "models/map-models/lsdblackspace/new model.vmdl"
+      }
+    }
+  }
+}

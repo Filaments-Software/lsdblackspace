@@ -1,0 +1,29 @@
+{
+  "guid": "f459fb41-754a-4708-b9ad-7bab49a3188e",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Dev Glass 02",
+      "Type": "material",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "devglass02",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "SingleAssetSource": "materials/dev_nyro/dev_glass-02.vmat",
+        "ParentPackage": "fss.lsdblackspace"
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}
